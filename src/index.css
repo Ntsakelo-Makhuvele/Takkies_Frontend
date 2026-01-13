@@ -1,0 +1,22 @@
+@font-face {
+    font-family: LatoLight;
+    src: url('./fonts/Lato-Light.ttf');
+}
+
+@font-face {
+    font-family: LatoRegular;
+    src: url('./fonts/Lato-Regular.ttf');
+}
+
+@font-face {
+    font-family: LatoBlackItalic;
+    src: url('./fonts/Lato-BlackItalic.ttf');
+}
+
+@import "tailwindcss";
+
+@theme{
+    --font-lato-light:LatoLight;
+    --font-lato-regular:LatoRegular;
+    --font-lato-italic: LatoBlackItalic
+}
